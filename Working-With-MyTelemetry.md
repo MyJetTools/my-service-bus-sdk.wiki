@@ -14,7 +14,7 @@ impl SubscriberCallback<MySbModel> for DepositConfirmationSubscriber {
 
 
         while let Some(msg) = messages_reader.get_next_message() {
-            //We decided to start tracking event with telemetry (we can cancel our decision to track event in the future)
+            //We decided to start tracking event with telemetry (we can cancel our decision to track our event in the future)
             let my_telemetry = msg.my_telemetry.engage_telemetry();
 
             let message = msg.take_message();
