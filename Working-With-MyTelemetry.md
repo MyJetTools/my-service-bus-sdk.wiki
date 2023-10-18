@@ -9,7 +9,7 @@ Every time new message is arriving, there is an option to track event in telemet
 impl SubscriberCallback<MySbModel> for DepositConfirmationSubscriber {
     async fn handle_messages(
         &self,
-        messages_reader: &mut MessagesReader<DepositConfirmationSbModel>,
+        messages_reader: &mut MessagesReader<MySbModel>,
     ) -> Result<(), MySbSubscriberHandleError> {
 
 
