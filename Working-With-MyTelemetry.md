@@ -38,7 +38,7 @@ impl SubscriberCallback<MySbModel> for DepositConfirmationSubscriber {
 
 
 async fn handle_my_message(msg: &MySbModel)->bool{
-  // Returns true if we want event to be writtent to server
+  // Returns true if we want event to be written to telemetry server
 }
 
 ```
