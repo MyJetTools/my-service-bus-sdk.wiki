@@ -1,6 +1,6 @@
 MyTelemetry can be enabled with feature "my-telemetry".
 
-# How to use it in Subscriber level
+# How to use it in Subscriber case
 
 Every time new message is arriving, there is an option to track event in telemetry server.
 
