@@ -27,7 +27,7 @@ impl SubscriberCallback<MySbModel> for DepositConfirmationSubscriber {
                message.my_telemetry.add_tag("bidask", format!("{operation:?}"));
             }
             else{
-              //We desided not to write telemetry at the end of the day - we can mark it to ignore to write
+              //Here our decision not to write telemetry
               message.my_telemetry.ignore_this_event();
             }
         }
